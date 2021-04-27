@@ -9,7 +9,7 @@ Auth model examples
         "created_at": "2021-04-26 13:17:14",
         "updated_at": "2021-04-26 13:17:14",
         "username": "admin",
-        "password": "......"
+        "password": "......",
         "role": 1,
         "email": "",
         "isAdmin": true
