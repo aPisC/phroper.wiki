@@ -1,6 +1,10 @@
 # Auth
 
-## Login
+<details>
+<summary>Login</summary>
+
+Generating a jwt token for the user authenticated by credentials.
+
 **URL** : `/api/auth/login`  
 **Method** : `POST`  
 **Auth required** : NO  
@@ -28,9 +32,13 @@
     "jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyaWQiOjEsImV4cCI6MTYxOTYzODUxMn0.3v2pgxGCiYR_uXSKaCJIglScFT4aK3t2PSQv_CIG2qM"
 }
 ```
+</details>
 
 
-## Register
+<details><summary>Register</summary>
+
+Registering a new user
+
 **URL** : `/api/auth/register`  
 **Method** : `POST`  
 **Auth required** : NO  
@@ -59,9 +67,13 @@
     "jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyaWQiOjEsImV4cCI6MTYxOTYzODUxMn0.3v2pgxGCiYR_uXSKaCJIglScFT4aK3t2PSQv_CIG2qM"
 }
 ```
+</details>
 
 
-## Me
+<details><summary>Me</summary>
+
+Gets the data of the current user
+
 **URL** : `/api/auth/me`  
 **Method** : `GET`  
 **Auth required** : YES  
@@ -82,5 +94,7 @@
     }
 }
 ```
+
+</details>
 
 
